@@ -1,0 +1,13 @@
+{
+  "name": "action-agents-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Action Agents style reseller demo built on the Maritime SDK: AI employees with their own phone, email, and identity, one micro-VM each.",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "maritime-sdk": "^0.7.0"
+  }
+}
